@@ -93,7 +93,7 @@ As of Rswift 7, Swift Package Manager is the recommended method of installation.
 
 ### Xcode project using SPM (Recommended)
 
-[Demo Video: Install R.swift in Xcode with SPM](Documentation/RswiftSPMInstallation.mp4)
+[Demo Video: Install R.swift in Xcode with SPM](Documentation/Images/RswiftSPMInstallation.mp4)
 
 1. In Project Settings, on the tab "Package Dependencies", click "+", search for `https://github.com/mac-cain13/R.swift` and click "Add Package".
 2. Select the target that will use R.swift next to "RswiftLibrary" and click "Add Package".
